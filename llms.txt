@@ -1,0 +1,24 @@
+# Locker Pro — Password Manager for iPhone & iPad
+
+Locker Pro is a password manager and private information vault for iPhone and iPad, published by MXCode (App Store ID 1378182799). It stores logins, notes, photos, voice recordings and hand-drawn notes encrypted on the device, with an optional encrypted backup to the user's own iCloud. There is no account and no Locker-operated vault server; the developer cannot read entries or reset the master passcode. Unlock methods: gesture pattern, passcode, Touch ID and Face ID.
+
+The app is free to download. Advanced tools, including iCloud backup and restore, CSV import and export, and data self-destruct, require an optional auto-renewing Locker Pro subscription managed by Apple.
+
+## Pages
+
+- [Home](https://elaine202309.github.io/locker-website/): product overview, features, security model, backup and FAQ.
+- [How to use](https://elaine202309.github.io/locker-website/how-to-use.html): six-step setup guide, CSV import and troubleshooting.
+- [Support](https://elaine202309.github.io/locker-website/support.html): common fixes, iCloud restore, subscriptions and contact.
+- [Privacy Policy](https://elaine202309.github.io/locker-website/privacy.html): what the app and website do with data.
+- [Terms of Use](https://elaine202309.github.io/locker-website/terms.html): licence, subscriptions and liability.
+
+## Key facts
+
+- Platform: iPhone and iPad, iOS/iPadOS 15.6 or later.
+- Price: free download; optional auto-renewing subscription for advanced features.
+- App Store: https://apps.apple.com/us/app/locker-pro-password-manager/id1378182799
+- Support: support@mxcode.com
+- Since 2018; 4.8 App Store rating (245 ratings, US) at the time of writing.
+- The password generator, Face ID and Touch ID are available without a subscription.
+- No Mac app and no Android app.
+- A forgotten passcode cannot be reset; iCloud backup is the only recovery path.
