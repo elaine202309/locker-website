@@ -2,7 +2,8 @@
 
 Static marketing and support site for **Locker Pro – Password Manager** (App Store ID `1378182799`), an iPhone/iPad password manager and private vault by MXCode.
 
-- **Live URL (planned):** https://elaine202309.github.io/locker-website/
+- **Live URL:** https://elaine202309.github.io/locker-website/
+- **Repository:** https://github.com/elaine202309/locker-website (public, `main`, site served from the repo root)
 - **App Store:** https://apps.apple.com/us/app/locker-pro-password-manager/id1378182799
 - **Support:** support@mxcode.com
 - **Stack:** plain HTML/CSS/JS, no build step. `tools/` scripts are for asset generation and QA only and are not needed to serve the site.
@@ -51,10 +52,7 @@ node tools/check-links.js      # local links, assets, anchors, ids, meta
 
 ## Deploy
 
-1. Create a public GitHub repo (suggested name: `locker-website`).
-2. Push the site root to `main`.
-3. Settings → Pages → Deploy from a branch → `main` / `/ (root)`.
-4. The canonical, OG and sitemap URLs already point at `https://elaine202309.github.io/locker-website/`.
+Deployed on 2026-12-14: public repo `elaine202309/locker-website`, GitHub Pages from `main` / `/ (root)`, HTTPS enforced. Pushing to `main` triggers a rebuild in about a minute.
 
 If a custom domain is chosen later, replace the absolute URLs in every HTML file, `sitemap.xml`, `robots.txt`, `llms.txt`, and add a `CNAME` file. All in-site links are relative so the site works from a project path or a domain.
 
@@ -84,7 +82,8 @@ The phone screens in the hero, unlock and records sections are **hand-built HTML
 
 ## Before launch checklist
 
-- [ ] Decide whether to deploy at the GitHub Pages URL or a custom domain; update absolute URLs if needed.
+- [x] Deployed to https://elaine202309.github.io/locker-website/ on 2026-12-14.
+- [ ] If a custom domain is chosen, add a `CNAME` and replace all absolute URLs.
 - [ ] Legal review of `privacy.html` and `terms.html` (governing law: PRC; Apple EULA linked).
 - [ ] Verify the current subscription feature gating (especially Face ID/Touch ID) and whether voice recording is in the shipping build.
 - [ ] Re-check rating count and version before promotion.
