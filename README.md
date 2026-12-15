@@ -2,8 +2,9 @@
 
 Static marketing and support site for **Locker Pro – Password Manager** (App Store ID `1378182799`), an iPhone/iPad password manager and private vault by MXCode.
 
-- **Live URL:** https://elaine202309.github.io/locker-website/
+- **Live URL:** https://locker.mxcode.com/ (custom domain, Cloudflare-proxied; `CNAME` in the repo)
 - **Repository:** https://github.com/elaine202309/locker-website (public, `main`, site served from the repo root)
+- **GitHub Pages URL:** https://elaine202309.github.io/locker-website/ — now 301-redirects to the custom domain
 - **App Store:** https://apps.apple.com/us/app/locker-pro-password-manager/id1378182799
 - **Support:** support@mxcode.com
 - **Stack:** plain HTML/CSS/JS, no build step. `tools/` scripts are for asset generation and QA only and are not needed to serve the site.
@@ -52,9 +53,9 @@ node tools/check-links.js      # local links, assets, anchors, ids, meta
 
 ## Deploy
 
-Deployed on 2026-12-14: public repo `elaine202309/locker-website`, GitHub Pages from `main` / `/ (root)`, HTTPS enforced. Pushing to `main` triggers a rebuild in about a minute.
+Deployed on 2026-12-14: public repo `elaine202309/locker-website`, GitHub Pages from `main` / `/ (root)`. Pushing to `main` triggers a rebuild in about a minute. The custom domain `locker.mxcode.com` was bound on 2026-12-15 via the Pages settings (GitHub wrote `CNAME`) and is proxied through Cloudflare — all canonical, OG and sitemap URLs now use `https://locker.mxcode.com/`.
 
-If a custom domain is chosen later, replace the absolute URLs in every HTML file, `sitemap.xml`, `robots.txt`, `llms.txt`, and add a `CNAME` file. All in-site links are relative so the site works from a project path or a domain.
+If the domain changes again, replace the absolute URLs in every HTML file, `sitemap.xml`, `robots.txt`, `llms.txt`, and update `CNAME`. All in-site links are relative.
 
 ## Content sources and constraints
 
@@ -82,10 +83,11 @@ The phone screens in the hero, unlock and records sections are **hand-built HTML
 
 ## Before launch checklist
 
-- [x] Deployed to https://elaine202309.github.io/locker-website/ on 2026-12-14.
-- [ ] If a custom domain is chosen, add a `CNAME` and replace all absolute URLs.
+- [x] Deployed to https://locker.mxcode.com/ (custom domain bound 2026-12-15).
+- [ ] Cloudflare: keep `http://` → `https://` redirect on (Always Use HTTPS), since GitHub-side certificate stays unissued behind the orange cloud.
 - [ ] Legal review of `privacy.html` and `terms.html` (governing law: PRC; Apple EULA linked).
-- [ ] Verify the current subscription feature gating (especially Face ID/Touch ID) and whether voice recording is in the shipping build.
+- [x] Subscription gating confirmed 2026-12-14: Face ID, Touch ID and the password generator are free; iCloud backup/restore, CSV import/export and data self-destruct require Locker Pro.
+- [ ] Verify voice recording in the shipping build.
 - [ ] Re-check rating count and version before promotion.
 - [ ] Confirm `support@mxcode.com` is monitored.
 - [ ] Consider localization for the eight App Store languages; the site currently has no language switcher.

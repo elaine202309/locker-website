@@ -6,11 +6,11 @@ The app is free to download. Advanced tools, including iCloud backup and restore
 
 ## Pages
 
-- [Home](https://elaine202309.github.io/locker-website/): product overview, features, security model, backup and FAQ.
-- [How to use](https://elaine202309.github.io/locker-website/how-to-use.html): six-step setup guide, CSV import and troubleshooting.
-- [Support](https://elaine202309.github.io/locker-website/support.html): common fixes, iCloud restore, subscriptions and contact.
-- [Privacy Policy](https://elaine202309.github.io/locker-website/privacy.html): what the app and website do with data.
-- [Terms of Use](https://elaine202309.github.io/locker-website/terms.html): licence, subscriptions and liability.
+- [Home](https://locker.mxcode.com/): product overview, features, security model, backup and FAQ.
+- [How to use](https://locker.mxcode.com/how-to-use.html): six-step setup guide, CSV import and troubleshooting.
+- [Support](https://locker.mxcode.com/support.html): common fixes, iCloud restore, subscriptions and contact.
+- [Privacy Policy](https://locker.mxcode.com/privacy.html): what the app and website do with data.
+- [Terms of Use](https://locker.mxcode.com/terms.html): licence, subscriptions and liability.
 
 ## Key facts
 

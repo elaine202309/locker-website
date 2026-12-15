@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://elaine202309.github.io/locker-website/sitemap.xml
+Sitemap: https://locker.mxcode.com/sitemap.xml
