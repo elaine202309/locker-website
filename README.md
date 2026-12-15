@@ -47,6 +47,7 @@ Add `?static` to any page to disable scroll-reveal animations (useful for screen
 node tools/prepare-images.js   # icon sizes + og-cover.png (headless Chrome)
 node tools/make-qr.js          # App Store QR code
 node tools/check-links.js      # local links, assets, anchors, ids, meta
+node tools/make-sitemap.js     # regenerate sitemap.xml from root HTML pages (domain read from CNAME)
 ```
 
 `prepare-images.js` and `make-qr.js` load `sharp` and `qrcode` from `C:/Users/elain/imgtool/node_modules`. The source icon lives in `images/source/` and is gitignored.
