@@ -92,4 +92,5 @@ The phone screens in the hero, unlock and records sections are **hand-built HTML
 - [ ] Re-check rating count and version before promotion.
 - [ ] Confirm `support@mxcode.com` is monitored.
 - [ ] Consider localization for the eight App Store languages; the site currently has no language switcher.
-- [ ] Add analytics only if desired — the privacy page currently promises no analytics/tracking cookies on this site.
+- [x] Google Tag Manager container `GTM-NBJ283WS` installed site-wide on 2026-12-15 (head script + noscript iframe); the privacy page now discloses Google Analytics. The GA4 configuration/measurement tag itself lives inside the GTM container.
+- [ ] Add a cookie consent banner if visitors from the EEA/UK must opt in before Google Analytics loads.
