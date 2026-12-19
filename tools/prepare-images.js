@@ -15,6 +15,16 @@ const out = (name) => path.join(root, "images", name);
   await sharp(src).resize(180, 180).png({ compressionLevel: 9 }).toFile(out("apple-touch-icon.png"));
   console.log("wrote app-icon.png, logo-mark.png, favicon-32.png, apple-touch-icon.png");
 
+  // App Store screenshots for the how-to guide (1242x2208 posters -> 520px WebP).
+  const shots = ["shot-unlock", "shot-customize", "shot-record", "shot-import", "shot-backup"];
+  for (const name of shots) {
+    await sharp(path.join(root, "images", "source", name + ".jpg"))
+      .resize({ width: 520 })
+      .webp({ quality: 82, effort: 5 })
+      .toFile(out(name + ".webp"));
+  }
+  console.log("wrote shot-*.webp (" + shots.length + " files)");
+
   // 1200x630 social card rendered from tools/og-card.html with headless Chrome.
   const { execFileSync } = require("child_process");
   const chrome = "C:/Program Files/Google/Chrome/Application/chrome.exe";
