@@ -32,7 +32,7 @@
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 <link rel="icon" sizes="32x32" href="images/favicon-32.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-<link rel="stylesheet" href="css/style.css?v=4">
+<link rel="stylesheet" href="css/style.css?v=5">
 <script>document.documentElement.classList.add("js");</script>
 <script type="application/ld+json">
 {
@@ -115,52 +115,6 @@
   </section>
 
 
-  <!-- App screenshots -->
-  <section class="section section--tight" id="screens">
-    <div class="container">
-      <div class="screens-head">
-        <div>
-          <p class="eyebrow">Screens</p>
-          <h2>A look inside<br>the app.</h2>
-        </div>
-        <p class="lead">Real screens from the App Store listing — the lock screen, the record editor, custom icons, backup and import.</p>
-      </div>
-      <ul class="shot-strip">
-        <li>
-          <figure class="shot-card">
-            <img src="images/shot-unlock.webp" width="520" height="924" alt="Locker Pro lock screen with a gesture pattern and a Touch ID prompt" loading="lazy">
-            <figcaption><span>01</span>Gesture &amp; fingerprint unlock</figcaption>
-          </figure>
-        </li>
-        <li>
-          <figure class="shot-card">
-            <img src="images/shot-customize.webp" width="520" height="924" alt="Choosing a colour and icon for a record in Locker Pro" loading="lazy">
-            <figcaption><span>02</span>Customize colour and icon</figcaption>
-          </figure>
-        </li>
-        <li>
-          <figure class="shot-card">
-            <img src="images/shot-record.webp" width="520" height="924" alt="Adding a record with text, a photo and a voice recording in Locker Pro" loading="lazy">
-            <figcaption><span>03</span>Text, photo, voice &amp; drawing</figcaption>
-          </figure>
-        </li>
-        <li>
-          <figure class="shot-card">
-            <img src="images/shot-import.webp" width="520" height="924" alt="Locker Pro settings with Batch Data Import and Export All Text Data" loading="lazy">
-            <figcaption><span>04</span>Import &amp; export</figcaption>
-          </figure>
-        </li>
-        <li>
-          <figure class="shot-card">
-            <img src="images/shot-backup.webp" width="520" height="924" alt="Locker Pro backup screen with iCloud backup, restore and merge rules" loading="lazy">
-            <figcaption><span>05</span>iCloud backup &amp; restore</figcaption>
-          </figure>
-        </li>
-      </ul>
-      <p class="shot-note">Screenshots from the Locker Pro App Store listing.</p>
-    </div>
-  </section>
-
   <section class="section">
     <div class="container guide-wrap">
       <aside class="guide-toc">
@@ -188,6 +142,13 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 19 6v5c0 4.4-3 7.4-7 9-4-1.6-7-4.6-7-9V6l7-3Z"/><path d="M12 8v4M12 15.5v.5"/></svg>
             <span><strong>Write the passcode down somewhere physical.</strong> A forgotten passcode cannot be reset by the developer and there is no recovery email. If you have an iCloud backup, read <a class="inline-link" href="#step-6">step 6</a>; otherwise the vault stays sealed.</span>
           </div>
+          <figure class="step-shot step-shot--pair">
+            <div class="shot-pair">
+              <img src="images/guide-gesture.webp" width="560" height="911" alt="Locker Pro gesture pattern unlock screen" loading="lazy">
+              <img src="images/guide-faceid.webp" width="560" height="911" alt="Locker Pro Face ID unlock screen" loading="lazy">
+            </div>
+            <figcaption>Gesture pattern and Face ID unlock</figcaption>
+          </figure>
         </section>
 
         <section class="guide-step" id="step-2">
@@ -197,6 +158,10 @@
           <p>Give every folder a colour and an icon. Locker includes thousands of icons, so the folder for travel can look like a plane and the folder for banking can look like a vault. The visual cue matters more than the label when you are scrolling quickly.</p>
           <div class="path"><b>Vault</b><i>→</i><b>+ New Folder</b><i>→</i>name, colour, icon</div>
           <p>Keep the structure shallow. Two levels — folder, then record — are enough for most people, and a flat structure is easier to search than a deep tree you will forget you built.</p>
+          <figure class="step-shot">
+            <img src="images/guide-folders.webp" width="560" height="689" alt="Locker Pro folder list open to Social, with a record edited alongside" loading="lazy">
+            <figcaption>Folder list and a record inside [Social]</figcaption>
+          </figure>
         </section>
 
         <section class="guide-step" id="step-3">
@@ -210,6 +175,10 @@
             <li>Put the recovery email or phone number in the note — not in the title.</li>
             <li>Keep the password field for the password, and let the note hold the context.</li>
           </ul>
+          <figure class="step-shot">
+            <img src="images/guide-record.webp" width="560" height="911" alt="Adding a record in Locker Pro with suggested related titles" loading="lazy">
+            <figcaption>Related titles are suggested as you type</figcaption>
+          </figure>
         </section>
 
         <section class="guide-step" id="step-4">
@@ -221,6 +190,10 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 19 6v5c0 4.4-3 7.4-7 9-4-1.6-7-4.6-7-9V6l7-3Z"/><path d="M9.5 9.5l5 5M14.5 9.5l-5 5"/></svg>
             <span><strong>Attachments are still your data.</strong> A photo of a passport is as sensitive as the passport itself. Keep it in the vault, not in the camera roll, and delete the original if you do not need it elsewhere.</span>
           </div>
+          <figure class="step-shot">
+            <img src="images/guide-attach.webp" width="560" height="911" alt="Locker Pro record editor with extra text fields and a voice recorder" loading="lazy">
+            <figcaption>Extra text fields and voice recording</figcaption>
+          </figure>
         </section>
 
         <section class="guide-step" id="step-5">
@@ -234,6 +207,10 @@
             <li>Put the email address in the login field and everything else in the note.</li>
             <li>Give folders distinct colours, and keep the list short enough to see at once.</li>
           </ul>
+          <figure class="step-shot">
+            <img src="images/guide-icons.webp" width="560" height="911" alt="Choosing a colour and an icon for a record in Locker Pro" loading="lazy">
+            <figcaption>Colour and icon picker</figcaption>
+          </figure>
         </section>
 
         <section class="guide-step" id="step-6">
@@ -244,6 +221,13 @@
           <p><strong>CSV import and export</strong> are part of Locker Pro too. Export writes a plain-text copy you can keep offline — useful for migrating to another manager or for a paper-trail backup — but a CSV is not encrypted, so treat the file like a printed password list.</p>
           <div class="path"><b>Backup</b><i>→</i><b>Backup to iCloud</b><i>→</i>wait for completion</div>
           <p>Do a test restore before you need one. The worst time to discover that your backup is from an old Apple ID is after the old phone is gone.</p>
+          <figure class="step-shot step-shot--pair">
+            <div class="shot-pair">
+              <img src="images/guide-backup.webp" width="560" height="911" alt="Locker Pro Backup screen with Backup, Restore and Rules of backup and restore" loading="lazy">
+              <img src="images/guide-merge.webp" width="560" height="911" alt="Locker Pro backup rules screen showing Merge and Overwrite options" loading="lazy">
+            </div>
+            <figcaption>Backup, Restore and merge rules</figcaption>
+          </figure>
         </section>
 
         <section class="guide-step" id="import">
@@ -260,6 +244,10 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 19 6v5c0 4.4-3 7.4-7 9-4-1.6-7-4.6-7-9V6l7-3Z"/><path d="M12 8v4M12 15.5v.5"/></svg>
             <span><strong>A CSV export is unencrypted.</strong> After a successful import, delete the file from your computer and from any cloud drive it touched. Do not email it to yourself.</span>
           </div>
+          <figure class="step-shot">
+            <img src="images/guide-import.webp" width="560" height="911" alt="Locker Pro Settings with Batch Data Import and Export All Text Data" loading="lazy">
+            <figcaption>Batch import and export in Settings</figcaption>
+          </figure>
         </section>
 
         <section class="guide-step" id="trouble">

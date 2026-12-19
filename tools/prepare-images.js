@@ -15,15 +15,25 @@ const out = (name) => path.join(root, "images", name);
   await sharp(src).resize(180, 180).png({ compressionLevel: 9 }).toFile(out("apple-touch-icon.png"));
   console.log("wrote app-icon.png, logo-mark.png, favicon-32.png, apple-touch-icon.png");
 
-  // App Store screenshots for the how-to guide (1242x2208 posters -> 520px WebP).
-  const shots = ["shot-unlock", "shot-customize", "shot-record", "shot-import", "shot-backup"];
-  for (const name of shots) {
-    await sharp(path.join(root, "images", "source", name + ".jpg"))
-      .resize({ width: 520 })
-      .webp({ quality: 82, effort: 5 })
-      .toFile(out(name + ".webp"));
+  // Product screenshots for the how-to guide (white-background device shots from mxcode.com -> WebP).
+  const shots = [
+    ["raw-gesture.png", "guide-gesture.webp"],
+    ["raw-faceid.png", "guide-faceid.webp"],
+    ["raw-folders.png", "guide-folders.webp"],
+    ["raw-record.png", "guide-record.webp"],
+    ["raw-attach.png", "guide-attach.webp"],
+    ["raw-icons.png", "guide-icons.webp"],
+    ["raw-backup.png", "guide-backup.webp"],
+    ["raw-merge.png", "guide-merge.webp"],
+    ["raw-import.png", "guide-import.webp"]
+  ];
+  for (const [srcName, outName] of shots) {
+    await sharp(path.join(root, "images", "source", srcName))
+      .resize({ width: 560, withoutEnlargement: true })
+      .webp({ quality: 84, effort: 5 })
+      .toFile(out(outName));
   }
-  console.log("wrote shot-*.webp (" + shots.length + " files)");
+  console.log("wrote guide-*.webp (" + shots.length + " files)");
 
   // 1200x630 social card rendered from tools/og-card.html with headless Chrome.
   const { execFileSync } = require("child_process");
