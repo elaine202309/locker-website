@@ -41,7 +41,8 @@ htmlFiles.forEach((file) => {
       checkAnchor(file, url);
       continue;
     }
-    const [target, hash] = url.split("#");
+    const [rawTarget, hash] = url.split("#");
+    const target = (rawTarget || "").split("?")[0];
     if (!target) continue;
     const resolved = path.resolve(root, target);
     if (!fs.existsSync(resolved)) {
