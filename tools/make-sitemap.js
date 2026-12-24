@@ -14,9 +14,11 @@ const base = fs.existsSync(cnamePath)
 /* index first, then the main pages in reading order; anything else added later
    is appended alphabetically. 404 is never listed. */
 const KNOWN = {
-  "index.html": { loc: "", changefreq: "monthly", priority: "1.0" },
+  "index.html": { changefreq: "monthly", priority: "1.0" },
   "how-to-use.html": { changefreq: "monthly", priority: "0.8" },
+  "blog.html": { changefreq: "weekly", priority: "0.7" },
   "support.html": { changefreq: "monthly", priority: "0.7" },
+  "blog/how-to-store-passwords-on-iphone-without-an-account.html": { changefreq: "monthly", priority: "0.6" },
   "privacy.html": { changefreq: "yearly", priority: "0.3" },
   "terms.html": { changefreq: "yearly", priority: "0.3" }
 };
@@ -27,8 +29,13 @@ const lastmod = today.getFullYear() + "-" +
   String(today.getMonth() + 1).padStart(2, "0") + "-" +
   String(today.getDate()).padStart(2, "0");
 
-const pages = fs.readdirSync(root)
-  .filter((f) => f.endsWith(".html") && f !== "404.html")
+const pageFiles = [
+  ...fs.readdirSync(root).filter((f) => f.endsWith(".html") && f !== "404.html"),
+  ...(fs.existsSync(path.join(root, "blog"))
+    ? fs.readdirSync(path.join(root, "blog")).filter((f) => f.endsWith(".html")).map((f) => "blog/" + f)
+    : [])
+];
+const pages = pageFiles
   .sort((a, b) => {
     const ai = ORDER.indexOf(a), bi = ORDER.indexOf(b);
     if (ai !== -1 || bi !== -1) return (ai === -1 ? 999 : ai) - (bi === -1 ? 999 : bi);

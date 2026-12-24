@@ -20,6 +20,8 @@ Static marketing and support site for **Locker Pro – Password Manager** (App S
 | `privacy.html` | Site and app privacy policy |
 | `terms.html` | Terms of use |
 | `404.html` | Not-found page |
+| `blog.html` | Blog index (featured post card) |
+| `blog/how-to-store-passwords-on-iphone-without-an-account.html` | First article, with product screenshots and FAQ JSON-LD |
 | `sitemap.xml`, `robots.txt`, `llms.txt` | Crawler metadata |
 
 ## Local preview

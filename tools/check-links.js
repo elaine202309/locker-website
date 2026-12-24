@@ -4,7 +4,12 @@ const fs = require("fs");
 const path = require("path");
 
 const root = path.resolve(__dirname, "..");
-const htmlFiles = fs.readdirSync(root).filter((f) => f.endsWith(".html"));
+const htmlFiles = [
+  ...fs.readdirSync(root).filter((f) => f.endsWith(".html")),
+  ...(fs.existsSync(path.join(root, "blog"))
+    ? fs.readdirSync(path.join(root, "blog")).filter((f) => f.endsWith(".html")).map((f) => "blog/" + f)
+    : [])
+];
 const ids = new Map();
 const problems = [];
 
@@ -44,12 +49,15 @@ htmlFiles.forEach((file) => {
     const [rawTarget, hash] = url.split("#");
     const target = (rawTarget || "").split("?")[0];
     if (!target) continue;
-    const resolved = path.resolve(root, target);
+    const resolved = path.resolve(path.dirname(path.join(root, file)), target);
     if (!fs.existsSync(resolved)) {
       problems.push(`${file}: missing file ${target}`);
       continue;
     }
-    if (hash && target.endsWith(".html")) checkAnchor(target, "#" + hash);
+    if (hash && target.endsWith(".html")) {
+      const rel = path.relative(root, resolved).replace(/\\/g, "/");
+      checkAnchor(rel, "#" + hash);
+    }
   }
 
   const canonical = html.match(/<link rel="canonical" href="([^"]+)"/);

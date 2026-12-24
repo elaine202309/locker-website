@@ -8,6 +8,8 @@ The app is free to download. Advanced tools, including iCloud backup and restore
 
 - [Home](https://locker.mxcode.com/): product overview, features, security model, backup and FAQ.
 - [How to use](https://locker.mxcode.com/how-to-use.html): six-step setup guide, CSV import and troubleshooting.
+- [Blog](https://locker.mxcode.com/blog.html): practical guides on passwords and privacy on iPhone.
+- [How to Store Passwords on iPhone Without an Account](https://locker.mxcode.com/blog/how-to-store-passwords-on-iphone-without-an-account.html): options, setup steps, backup and trade-offs of a no-account vault.
 - [Support](https://locker.mxcode.com/support.html): common fixes, iCloud restore, subscriptions and contact.
 - [Privacy Policy](https://locker.mxcode.com/privacy.html): what the app and website do with data.
 - [Terms of Use](https://locker.mxcode.com/terms.html): licence, subscriptions and liability.
