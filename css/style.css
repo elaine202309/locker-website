@@ -1822,6 +1822,35 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .post-feature p { font-size: 15px; line-height: 1.65; color: var(--muted); }
 .post-feature .text-link { margin-top: 6px; }
 
+.blog-more-title { font-size: clamp(24px, 3vw, 32px); letter-spacing: -.035em; margin: 64px 0 24px; }
+.post-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.post-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 22px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-sm);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.post-card:hover { transform: translateY(-4px); box-shadow: 0 26px 54px -30px rgba(7, 26, 48, .36); }
+.post-card__media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 26px 20px;
+  min-height: 220px;
+  background: radial-gradient(360px 260px at 70% 20%, rgba(111, 227, 255, .26), transparent 65%), linear-gradient(150deg, #eaf3ff, #dcebff);
+  border-bottom: 1px solid var(--line-soft);
+}
+.post-card__media img { width: min(100%, 170px); height: auto; filter: drop-shadow(0 16px 22px rgba(7, 26, 48, .16)); }
+.post-card__body { padding: 22px 24px 24px; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; flex: 1; }
+.post-card__body h3 { font-size: 20px; line-height: 1.2; letter-spacing: -.03em; }
+.post-card__body h3 a:hover { color: var(--blue-deep); }
+.post-card__body p { font-size: 14px; line-height: 1.6; color: var(--muted); }
+.post-card .text-link { margin-top: auto; font-size: 14px; }
+
 /* ---------- article ---------- */
 
 .article-wrap { max-width: 800px; margin: 0 auto; }
@@ -1948,12 +1977,15 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 
 @media (max-width: 1020px) {
+  .post-grid { grid-template-columns: repeat(2, 1fr); }
   .post-feature { grid-template-columns: 1fr; }
   .post-feature__media { border-right: 0; border-bottom: 1px solid var(--line-soft); min-height: 260px; }
   .post-feature__body { padding: 32px 28px; }
 }
 
 @media (max-width: 760px) {
+  .post-grid { grid-template-columns: 1fr; }
+  .blog-more-title { margin-top: 46px; }
   .article { font-size: 16px; }
   .article .lede { font-size: 17.5px; }
   .article h2 { font-size: 24px; margin-top: 42px; padding-top: 26px; }
