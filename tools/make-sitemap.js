@@ -20,6 +20,7 @@ const KNOWN = {
   "support.html": { changefreq: "monthly", priority: "0.7" },
   "blog/how-to-store-passwords-on-iphone-without-an-account.html": { changefreq: "monthly", priority: "0.6" },
   "blog/how-to-import-passwords-from-excel-or-csv-into-your-iphone.html": { changefreq: "monthly", priority: "0.6" },
+  "blog/how-to-back-up-passwords-to-icloud-and-restore-on-a-new-iphone.html": { changefreq: "monthly", priority: "0.6" },
   "privacy.html": { changefreq: "yearly", priority: "0.3" },
   "terms.html": { changefreq: "yearly", priority: "0.3" }
 };

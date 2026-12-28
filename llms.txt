@@ -11,6 +11,7 @@ The app is free to download. Advanced tools, including iCloud backup and restore
 - [Blog](https://locker.mxcode.com/blog.html): practical guides on passwords and privacy on iPhone.
 - [How to Store Passwords on iPhone Without an Account](https://locker.mxcode.com/blog/how-to-store-passwords-on-iphone-without-an-account.html): options, setup steps, backup and trade-offs of a no-account vault.
 - [How to Import Passwords from Excel or CSV into Your iPhone](https://locker.mxcode.com/blog/how-to-import-passwords-from-excel-or-csv-into-your-iphone.html): preparing a CSV, Excel formatting traps, safe transfer and Batch Data Import.
+- [How to Back Up Passwords to iCloud and Restore on a New iPhone](https://locker.mxcode.com/blog/how-to-back-up-passwords-to-icloud-and-restore-on-a-new-iphone.html): manual iCloud backup, Merge/Overwrite and Keep Both/Keep New rules, restoring on a new device.
 - [Support](https://locker.mxcode.com/support.html): common fixes, iCloud restore, subscriptions and contact.
 - [Privacy Policy](https://locker.mxcode.com/privacy.html): what the app and website do with data.
 - [Terms of Use](https://locker.mxcode.com/terms.html): licence, subscriptions and liability.

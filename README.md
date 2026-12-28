@@ -23,6 +23,7 @@ Static marketing and support site for **Locker Pro – Password Manager** (App S
 | `blog.html` | Blog index (featured post card) |
 | `blog/how-to-store-passwords-on-iphone-without-an-account.html` | First article, with product screenshots and FAQ JSON-LD |
 | `blog/how-to-import-passwords-from-excel-or-csv-into-your-iphone.html` | Second article: CSV/Excel import guide |
+| `blog/how-to-back-up-passwords-to-icloud-and-restore-on-a-new-iphone.html` | Third article: iCloud backup, rules and restore on a new iPhone |
 | `sitemap.xml`, `robots.txt`, `llms.txt` | Crawler metadata |
 
 ## Local preview
