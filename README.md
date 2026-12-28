@@ -24,6 +24,8 @@ Static marketing and support site for **Locker Pro – Password Manager** (App S
 | `blog/how-to-store-passwords-on-iphone-without-an-account.html` | First article, with product screenshots and FAQ JSON-LD |
 | `blog/how-to-import-passwords-from-excel-or-csv-into-your-iphone.html` | Second article: CSV/Excel import guide |
 | `blog/how-to-back-up-passwords-to-icloud-and-restore-on-a-new-iphone.html` | Third article: iCloud backup, rules and restore on a new iPhone |
+
+Every blog article carries an inline `.article-cta` card right after its lede paragraph; the CTA headline/description must be written specifically for that article.
 | `sitemap.xml`, `robots.txt`, `llms.txt` | Crawler metadata |
 
 ## Local preview
